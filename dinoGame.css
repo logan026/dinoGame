@@ -8,6 +8,8 @@
     margin: auto;
     background-image: url('https://media.istockphoto.com/id/1182467056/vector/cute-meadow-area-with-clouds-stars-and-mountains.jpg?s=612x612&w=0&k=20&c=SwM7C0pbLBDmJRKXJLwGfFVPB2Tl5boff8kYmQOs3mg=');
     background-size: cover;
+    background-repeat: repeat-x;
+    animation: bigScroll 4s linear infinite;
 }
 #dinosaur {
     height: 75px;
@@ -25,14 +27,23 @@
     left: 550px;
     background-image: url('https://static.vecteezy.com/system/resources/thumbnails/049/379/217/small/a-retro-styled-pixel-art-illustration-of-a-sharp-gray-rock-with-many-edges-and-bumps-png.png');
     background-size: cover;
-    animation: rock 1.33s infinite;
+    animation: rockLeft 1.33s infinite;
 }
-@keyframes rock {
-    0% {
-        left: 550px;
+
+@keyframes rockLeft {
+    from {
+        left: 600px;
     }
-    100% {
+    to {
         left: -50px;
+    }
+}
+@keyframes bigScroll {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: -600px 0;
     }
 }
 .jump-animation{
